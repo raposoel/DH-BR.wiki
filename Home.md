@@ -24,6 +24,7 @@ e como usar à mesa.
 | Vínculo Oculto ↔ Escondido | [[Oculto e Escondido]] |
 | Item Transformação | [[Transformação]] |
 | Dado de Matança, Dano Extra, Range Customizado e outros efeitos pra homebrew | [[Matança e Automações de Efeito]] |
+| Macros prontas (Tamanho, Ficha Aleatória, Atualizar Personagem, Luzes) | [[Macros]] |
 
 ## Outras páginas
 

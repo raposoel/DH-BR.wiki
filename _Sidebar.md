@@ -11,6 +11,7 @@
 - [Oculto e Escondido](Oculto-e-Escondido)
 - [Transformação](Transformação)
 - [Matança e Automações de Efeito](Matança-e-Automações-de-Efeito)
+- [Macros](Macros)
 
 **Outros**
 - [Problemas Conhecidos](Problemas-Conhecidos)
